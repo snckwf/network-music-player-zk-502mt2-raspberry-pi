@@ -1,7 +1,7 @@
 # Bridge-shaped network music player with ZK-502MT2.0 stereo amplifier (Raspberry Pi 4, compatible with Volumio)
 
 > 📖 **Full article with step-by-step explanations (in Italian):**  
-> **[Lettore di rete Volumio con ZK-502MT2.0 e casse passive - www.emgi.it](https://www.emgi.it/2026/12/23/lettore-volumio-zk-502mt2-casse-passive/)**
+> **[Lettore di rete Volumio con ZK-502MT2.0 - www.emgi.it](https://www.emgi.it/2026/12/23/lettore-volumio-zk-502mt2-casse-passive/)**
 >
 > More electronics, Arduino, ESP32, Home Assistant and 3D printing projects at **[www.emgi.it](https://www.emgi.it)**
 
