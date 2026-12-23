@@ -39,6 +39,7 @@ A stereo network player with a **Raspberry Pi 4** and a **ZK-502MT2.0** amplifie
 | Rectangular spring terminal | 2 | 25×16 mm cut-out, screws 30 mm apart |
 | 230 V panel socket, T2A fuse, KCD1-101 switch | 1 | 29×20 and 19×13 mm cut-outs |
 | M3×5.7 heat-set insert | 21 | 4.2 mm hole |
+| TPU filament | ~8 g | five feet, plus flexible glue |
 | Countersunk M3 screws | – | 13 of 8 mm, 4 of 10, 4 of 16, 4 of 20 with 8 nuts |
 
 ## Measure before you print
@@ -73,11 +74,11 @@ A stereo network player with a **Raspberry Pi 4** and a **ZK-502MT2.0** amplifie
 
 ## Enclosure
 
-About 312×156×212 mm, **1.2 kg of filament and 47 hours**, no supports (from trial slicing). **A large bed is needed**: bridge, front and back are 305 to 312 mm long; the files are set up for a 420 mm bed. 0.2 mm layers, 3 perimeters, 20 % infill, PETG except for the knobs.
+About 312×156×212 mm, **1.2 kg of filament and 48 hours**, no supports (from trial slicing). **A large bed is needed**: bridge, front and back are 305 to 312 mm long; the files are set up for a 420 mm bed. 0.2 mm layers, 3 perimeters, 20 % infill, PETG except for the knobs (PLA) and the feet (TPU).
 
 | Part | Colour | Time | Grams |
 |---|---|---|---|
-| `base` | purple | 9 h 49 min | 251 |
+| `base` | purple | 9 h 50 min | 250 |
 | `piloni` (pillars) | yellow | 8 h 42 min | 215 |
 | `ponte` (bridge) | yellow | 11 h 15 min | 347 |
 | `frontale` (front) | translucent yellow + purple | 4 h 21 min | 57 + 20 |
@@ -87,8 +88,15 @@ About 312×156×212 mm, **1.2 kg of filament and 47 hours**, no supports (from t
 | `calotta_230V` (mains cover) | black | 2 h 03 min | 49 |
 | `convogliatore` (air duct) | dark | 1 h | 12 |
 | `manopola` ×3 (knobs) | purple + yellow, PLA | 26 min | 6 + 1 |
+| `piedini_tpu` (5 feet in one file) | TPU, 100 % infill | 40 min | 8 |
 
 ![Inside the bridge](images/interno_ponte.png)
+
+### TPU feet
+
+Five TPU feet, one at each corner and one in the centre, keep the player steady and damp vibration. They are 20 mm wide, tapering to 16 mm, and 6 mm high. They are glued into 21 mm recesses, 1.5 mm deep, so they stick out 4.5 mm. `piedini_tpu.stl` holds all five: print them solid, wide face on the bed.
+
+![TPU feet under the base](images/piedini.png)
 
 ### Two-colour front
 
@@ -109,6 +117,7 @@ The front is one 3 mm piece, printed face up: 2.2 mm of translucent yellow, then
 4. Slide in front and amplifier from the back, then the support with LEDs, display and buttons.
 5. Slide in the tray with Raspberry Pi, power supply, mains cover and step-downs.
 6. Close with the back panel, fans and air duct already on it.
+7. Lightly sand and degrease feet and recesses, then glue the five TPU feet, wide face in, with a flexible adhesive suited to TPU.
 
 ## Which passive speakers
 
