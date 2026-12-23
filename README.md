@@ -7,7 +7,7 @@
 
 ![Volumio on Raspberry Pi with stereo amp](images/cover.png)
 
-> The enclosure is designed and checked on the computer, but **it has not been printed or tested yet**. Images are renders. Some dimensions are assumptions: see [Measure before you print](#measure-before-you-print). Photos, tests and fixes will follow.
+> The enclosure is designed and checked on the computer, but **it has not been printed or tested yet**. Images are renders. Some dimensions are assumptions: see [Measure before you print](#measure-before-you-print).
 
 A stereo network player that runs **Volumio on a Raspberry Pi 4**, with a **ZK-502MT2.0** amplifier, in a bridge-shaped 3D printed case: the 12 V power supply is in the base, two pillars carry the cables, and the electronics sit in the bridge on a slide-out tray. For a 2.1 system with a DAC and wooden speakers see the [ZK-MT21 player](https://github.com/snckwf/network-music-player-zk-mt21-raspberry-pi).
 
