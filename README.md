@@ -1,7 +1,7 @@
-# Bridge-shaped network music player with ZK-502MT2.0 stereo amplifier (Raspberry Pi 4, compatible with Volumio)
+# Volumio network music player on Raspberry Pi 4 with ZK-502MT2.0 stereo amplifier, in a bridge-shaped case
 
 > 📖 **Full article with step-by-step explanations (in Italian):**  
-> **[Lettore di rete Volumio con ZK-502MT2.0 - www.emgi.it](https://www.emgi.it/2026/12/23/lettore-volumio-zk-502mt2-casse-passive/)**
+> **[Lettore di rete Volumio su Raspberry Pi con ZK-502MT2.0 - www.emgi.it](https://www.emgi.it/2026/12/23/lettore-volumio-zk-502mt2-casse-passive/)**
 >
 > More electronics, Arduino, ESP32, Home Assistant and 3D printing projects at **[www.emgi.it](https://www.emgi.it)**
 
@@ -9,7 +9,7 @@
 
 > The enclosure is designed and checked on the computer, but **it has not been printed or tested yet**. Images are renders. Some dimensions are assumptions: see [Measure before you print](#measure-before-you-print). Photos, tests and fixes will follow.
 
-A stereo network player with a **Raspberry Pi 4** and a **ZK-502MT2.0** amplifier in a bridge-shaped 3D printed case: the 12 V power supply is in the base, two pillars carry the cables, and the electronics sit in the bridge on a slide-out tray. For a 2.1 system with a DAC and wooden speakers see the [ZK-MT21 player](https://github.com/snckwf/network-music-player-zk-mt21-raspberry-pi).
+A stereo network player that runs **Volumio on a Raspberry Pi 4**, with a **ZK-502MT2.0** amplifier, in a bridge-shaped 3D printed case: the 12 V power supply is in the base, two pillars carry the cables, and the electronics sit in the bridge on a slide-out tray. For a 2.1 system with a DAC and wooden speakers see the [ZK-MT21 player](https://github.com/snckwf/network-music-player-zk-mt21-raspberry-pi).
 
 ## What it does
 
