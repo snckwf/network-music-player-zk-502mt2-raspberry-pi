@@ -101,6 +101,15 @@ The front is one 3 mm piece, printed face up: 2.2 mm of translucent yellow, then
 
 ![Front panel](images/frontale.png)
 
+## Assembly
+
+1. Fit the inserts, then socket, switch, terminals and 12 V power supply in the base. Pull the cables through the pillars and screw them on.
+2. Screw the bridge on the pillars, from inside.
+3. Mount the amplifier on the front with its own three potentiometer nuts.
+4. Slide in front and amplifier from the back, then the support with LEDs, display and buttons.
+5. Slide in the tray with Raspberry Pi, power supply, mains cover and step-downs.
+6. Close with the back panel, fans and air duct already on it.
+
 ## Which passive speakers
 
 At 12 V the amplifier can deliver about **18 W per channel into 4 Ω** and half of that into 8 Ω (calculated, not measured).
