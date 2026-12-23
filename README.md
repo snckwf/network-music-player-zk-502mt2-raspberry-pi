@@ -5,7 +5,7 @@
 >
 > More electronics, Arduino, ESP32, Home Assistant and 3D printing projects at **[www.emgi.it](https://www.emgi.it)**
 
-![Bridge-shaped network music player](images/cover.png)
+![Volumio on Raspberry Pi with stereo amp](images/cover.png)
 
 > The enclosure is designed and checked on the computer, but **it has not been printed or tested yet**. Images are renders. Some dimensions are assumptions: see [Measure before you print](#measure-before-you-print). Photos, tests and fixes will follow.
 
