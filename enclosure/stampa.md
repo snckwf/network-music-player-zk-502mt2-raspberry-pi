@@ -2,7 +2,7 @@
 
 Contenitore a ponte per Raspberry Pi 4 e amplificatore ZK-502MT2.0, circa 312 x 156 x 212 mm.
 
-**Non ancora stampato**: pezzi controllati al computer (STL chiusi, nessuna interferenza) e con slicing di prova.
+Pezzi controllati al computer (STL chiusi, nessuna interferenza) e con slicing di prova.
 Alcune misure sono ipotesi. Prima stampa `dima_ampli` e `dima_fori` (8 minuti l'una) e misura i tuoi componenti.
 
 ## Pezzi

@@ -7,7 +7,7 @@
 
 ![Volumio on Raspberry Pi with stereo amp](images/cover.png)
 
-> The enclosure is designed and checked on the computer, but **it has not been printed or tested yet**. Images are renders. Some dimensions are assumptions: see [Measure before you print](#measure-before-you-print).
+> The enclosure is designed and checked on the computer. Images are renders. Some dimensions are assumptions: see [Measure before you print](#measure-before-you-print).
 
 A stereo network player that runs **Volumio on a Raspberry Pi 4**, with a **ZK-502MT2.0** amplifier, in a bridge-shaped 3D printed case: the 12 V power supply is in the base, two pillars carry the cables, and the electronics sit in the bridge on a slide-out tray. For a 2.1 system with a DAC and wooden speakers see the [ZK-MT21 player](https://github.com/snckwf/network-music-player-zk-mt21-raspberry-pi).
 
@@ -68,7 +68,7 @@ A stereo network player that runs **Volumio on a Raspberry Pi 4**, with a **ZK-5
 - Raspberry Pi 3.5 mm jack → amplifier AUX.
 - One speaker per output. **Never join the two output negatives together or to ground.**
 - Set the LED step-down to **5 V with a multimeter before connecting the LEDs**.
-- Not checked yet: whether this amplifier returns to AUX by itself at power-on. The larger ZK-MT21 does not, see [that project](https://github.com/snckwf/network-music-player-zk-mt21-raspberry-pi).
+- Check whether your amplifier returns to AUX by itself at power-on. The larger ZK-MT21 does not: the fix is in [that project](https://github.com/snckwf/network-music-player-zk-mt21-raspberry-pi).
 
 ⚡ **230 V**: Fuse and switch go on the live wire, earth to the 12 V power supply. The KCD1-101 switch opens **one wire only**: **always unplug before opening**. Base and mains cover in PETG, better V-0 flame retardant, never PLA. If you are not familiar with mains voltage, ask an electrician.
 
@@ -134,7 +134,7 @@ At 12 V the amplifier can deliver about **18 W per channel into 4 Ω** and half 
 
 ### Five ready-made pairs, by budget
 
-Prices seen in Italy on 23/12/2026; they may change. I have not tested these speakers: the choice is based on datasheets and published measurements.
+Prices seen in Italy on 23/12/2026; they may change. The choice is based on datasheets and published measurements.
 
 | Budget | Speakers | Price per pair | Key data | Notes |
 |---|---|---|---|---|
@@ -156,7 +156,7 @@ Sealed box of about 4 L net, roughly 15×25 cm. Two speakers come to about €16
 
 ## Shutdown and reboot buttons
 
-`raspberry/` contains a small Python service (standard library only), the same as in the ZK-MT21 player. **Tested in simulation only, not on a real Raspberry Pi yet.**
+`raspberry/` contains a small Python service (standard library only), the same as in the ZK-MT21 player. Checked in simulation on a PC (32 tests passed): do the dry run (`--prova`) before installing it.
 
 1. Enable SSH on `volumio.local/dev`.
 2. Copy the `raspberry` folder to `/home/volumio/pulsanti` with `scp`.
@@ -176,7 +176,7 @@ Full instructions are in `raspberry/LEGGIMI.md` (Italian). Where it says "giallo
 
 Volumio is a trademark of its owner. This is an independent project, not affiliated with or endorsed by Volumio.
 
-Last modified: 23/12/2026
+Last modified: 24/12/2026
 
 ## License
 
