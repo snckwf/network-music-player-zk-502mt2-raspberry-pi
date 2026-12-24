@@ -150,9 +150,9 @@ Prices seen in Italy on 23/12/2026; they may change. The choice is based on data
 |---|---|---|---|
 | Woofer | 4 Ω, 30 W or more, flange up to 125 mm, cut-out up to 102 mm, Fs 55–65 Hz, Qts 0.40–0.50, Vas 4–6 L | [SB Acoustics SB12PFC25-4](https://www.axiomedia.it/it/midwoofer/1951/sb12pfc25-4-4-midwoofer-sb-acoustics-4-ohm.html) | €25.39 |
 | Tweeter | dome, 4 Ω, flange up to 100 mm, Fs below 1000 Hz, at least as sensitive as the woofer | [SB Acoustics SB26STC-C000-4](https://www.axiomedia.it/it/tweeter/1969/sb26stc-c000-4-tweeter-26mm-sb-acoustics-4-ohm.html) | €27.95 |
-| Crossover | two-way, 4 Ω, 2500–3000 Hz, 12 dB/octave, up to 110 mm wide | [Visaton HW 2/70 NG 4 Ω](https://www.reichelt.com/it/it/shop/prodotto/crossover_visaton_2_vie-22455) | €27.07 |
+| Crossover | two-way, 4 Ω, 2500–3000 Hz, 12 dB/octave, up to 110 mm wide | [YLY-2088 adjustable, 4-16 Ω, 70×50×25 mm](https://it.aliexpress.com/item/1005009535303437.html) | €4.83 |
 
-Sealed box of about 4 L net, roughly 15×25 cm. Two speakers come to about €161 without shipping, wood and terminals: **twice the price of the ready-made Lonpoo**. The tweeter is 4 dB louder than the woofer, so it needs an attenuator: about 1.5 Ω in series and 6.8 Ω in parallel with the tweeter. The −3 dB point is about 95 Hz. Attenuator and −3 dB point are calculated, not measured.
+Sealed box of about 4 L net, roughly 15×25 cm. Two speakers come to about €116 without shipping, wood and terminals: **one and a half times the price of the ready-made Lonpoo**. The tweeter is 4 dB louder than the woofer, so it needs an attenuator: about 1.5 Ω in series and 6.8 Ω in parallel with the tweeter. The −3 dB point is about 95 Hz. Attenuator and −3 dB point are calculated, not measured. The crossover is the same model used with the ZK-MT21 player. The seller does not state its crossover frequency: adjust it by ear with the jumpers, A and B for bass, C and D for treble.
 
 ## Shutdown and reboot buttons
 
